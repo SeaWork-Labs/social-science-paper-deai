@@ -1,0 +1,26 @@
+{
+  "name": "社科论文去AI味·学术提质（教授级校准/顶刊水准/投稿就绪分/中英文）",
+  "slug": "social-science-paper-deai",
+  "version": "2.5.0",
+  "author": "汕头职业技术学院·汤老师",
+  "source": "user",
+  "category": "学术写作",
+  "tags": [
+    "去AI味",
+    "降AIGC",
+    "社科论文",
+    "论文润色",
+    "学术提质",
+    "论文降重",
+    "AI痕迹",
+    "教授级",
+    "英文论文",
+    "顶刊水准",
+    "投稿就绪分",
+    "事实保真"
+  ],
+  "description_zh": "专治中英文社科论文的 AI 味——不是改字，是改学术质感。按社会学/教育学/马理论等 15 个学科校准到副教授/教授级、CSSCI/SSCI 顶刊水准；确定性脚本只改被点名的句子，事实保真硬闸门守死数字/引注/原话；v2.5 新增 AI 特征密度/千字与体裁自动加权、六维度「投稿就绪分」、H3 A/B 增益自检（反编造/越界/结构一致）、H1 收敛矩阵；改完给前后 AI 味下降图，让你亲眼看见改好了多少。中英文都接、纯本地零依赖。不代写、不编造、不吹包过检测。",
+  "description_en": "Remove AI writing traces from social-science papers in Chinese AND English — not by polishing words, but by elevating academic quality. Domain-calibrated to associate/full-professor, top-journal (CSSCI/SSCI) standards across 15 fields; a deterministic engine edits only flagged sentences while a fact-fidelity gate locks down every number, citation, and quote. v2.5 adds AI-trace density per 1k chars, genre auto-weighting, a six-dimension Submission Readiness score, H3 A/B gain self-check (anti-fabrication / boundary refusal / structural consistency), and the H1 convergence matrix; a before/after AI-trace drop chart shows exactly how much was improved. Local-only, zero dependencies. No ghostwriting, no fabrication, no 'guaranteed pass' claims.",
+  "homepage": "",
+  "license": "MIT"
+}
